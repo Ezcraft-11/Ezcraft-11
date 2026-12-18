@@ -33,8 +33,9 @@ Una app web para que las familias guarden los recuerdos, logros y crecimiento de
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
 | [Generador de fotos a Word](https://github.com/Ezcraft-11/Generador_fotos_word) | Convierte una carpeta de imágenes en un documento Word listo para imprimir. | Python |
-| [Kuali Café](https://github.com/Ezcraft-11/Kuali-Cafe) · [🌐 ver sitio](https://ezcraft-11.github.io/Kuali-Cafe/) | Sitio web para una cafetería. | HTML · CSS |
+| [Kuali Café](https://github.com/Ezcraft-11/Kuali-Cafe) · [🌐 ver sitio](https://ezcraft-11.github.io/Kuali-Cafe/) | Sitio para una cooperativa de café artesanal de Veracruz, con pedidos por WhatsApp. | HTML · CSS |
 | [Web con Flask](https://github.com/Ezcraft-11/Web_Flask) | Aplicación web con rutas estáticas y dinámicas. | Python · Flask |
+| [Mi mundo de Minecraft](https://github.com/Ezcraft-11/Ezcraft-web-minecraft) · [🌐 ver sitio](https://ezcraft-11.github.io/Ezcraft-web-minecraft/) | Guía para sobrevivir tu primera noche en Minecraft survival. | HTML · CSS |
 | [LED con Arduino](https://github.com/Ezcraft-11/LED_encendido) | Mi "Hola mundo" en electrónica. | C++ · Arduino |
 | [16 retos en Python](https://github.com/Ezcraft-11/16-Retos_principiantes) | 16 ejercicios de lógica para practicar. | Python |
 
