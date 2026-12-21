@@ -19,7 +19,7 @@ Mi meta es trabajar como **freelance**, creando **páginas web que automaticen e
 
 ## ⭐ Proyecto destacado: Nido 🪺
 
-**[🌐 nido-93ze.vercel.app](https://nido-93ze.vercel.app)**
+**[🌐 Ver la app](https://nido-93ze.vercel.app)** · **[📂 Ver el código](https://github.com/Ezcraft-11/nido)**
 
 Una app web para que las familias guarden los recuerdos, logros y crecimiento de su bebé en un espacio privado. La hice inspirado en **mi sobrino**.
 
